@@ -1,88 +1,88 @@
 {
   "age": {
-    "reference": "June 2025",
-    "base": "June 2020",
+    "reference": "June 2026",
+    "base": "June 2021",
     "years": 5,
-    "total_then": 247428,
-    "total_now": 265978,
-    "total_pct": 7.5,
+    "total_then": 248151,
+    "total_now": 270184,
+    "total_pct": 8.9,
     "bands": [
       {
         "key": "0-4",
         "label": "Under 5",
         "service": "Childcare and early learning",
-        "then": 17847,
-        "now": 17467,
-        "change": -380,
-        "pct": -2.1,
-        "share_now": 6.6
+        "then": 17604,
+        "now": 17285,
+        "change": -319,
+        "pct": -1.8,
+        "share_now": 6.4
       },
       {
         "key": "5-17",
         "label": "5 to 17",
         "service": "Schools",
-        "then": 44382,
-        "now": 45937,
-        "change": 1555,
-        "pct": 3.5,
-        "share_now": 17.3
+        "then": 44364,
+        "now": 46320,
+        "change": 1956,
+        "pct": 4.4,
+        "share_now": 17.1
       },
       {
         "key": "18-24",
         "label": "18 to 24",
         "service": null,
-        "then": 23302,
-        "now": 25422,
-        "change": 2120,
-        "pct": 9.1,
+        "then": 23031,
+        "now": 25962,
+        "change": 2931,
+        "pct": 12.7,
         "share_now": 9.6
       },
       {
         "key": "25-44",
         "label": "25 to 44",
         "service": "Housing and jobs",
-        "then": 84108,
-        "now": 93445,
-        "change": 9337,
-        "pct": 11.1,
-        "share_now": 35.1
+        "then": 84325,
+        "now": 95480,
+        "change": 11155,
+        "pct": 13.2,
+        "share_now": 35.3
       },
       {
         "key": "45-64",
         "label": "45 to 64",
         "service": null,
         "then": 57267,
-        "now": 58226,
-        "change": 959,
-        "pct": 1.7,
-        "share_now": 21.9
+        "now": 58571,
+        "change": 1304,
+        "pct": 2.3,
+        "share_now": 21.7
       },
       {
         "key": "65+",
         "label": "65 and over",
         "service": "Health and aged care",
-        "then": 20522,
-        "now": 25481,
-        "change": 4959,
-        "pct": 24.2,
-        "share_now": 9.6
+        "then": 21560,
+        "now": 26566,
+        "change": 5006,
+        "pct": 23.2,
+        "share_now": 9.8
       }
     ],
     "detail": {
       "primary_5_11": {
-        "then": 25087,
-        "now": 25301,
-        "pct": 0.9
+        "then": 25084,
+        "now": 25545,
+        "pct": 1.8
       },
       "secondary_12_17": {
-        "then": 19295,
-        "now": 20636,
-        "pct": 6.9
+        "then": 19280,
+        "now": 20775,
+        "pct": 7.8
       },
       "aged_85_plus": {
-        "then": 1126,
-        "now": 1668,
-        "pct": 48.1
+        "then": 1195,
+        "now": 1883,
+        "pct": 57.6
       }
     }
   },
@@ -198,14 +198,14 @@
         "pct_1y": 0.5
       }
     ],
-    "national_release_same_june": 265978,
-    "vintage_difference": 1422
+    "national_release_same_june": 266004,
+    "vintage_difference": 1448
   },
   "validation": {
     "age": {
-      "junes_compared": 45,
+      "junes_compared": 46,
       "first": "June 1981",
-      "last": "June 2025",
+      "last": "June 2026",
       "largest_difference": 0.0,
       "passes": true
     },

@@ -1,21 +1,21 @@
 {
-  "reference_period": "March 2026",
+  "reference_period": "June 2026",
   "series_start": "June 1981",
-  "quarters_in_series": 180,
-  "natural_increase_12m": 1969,
-  "net_interstate_migration_12m": -1589,
-  "net_overseas_migration_12m": 3585,
-  "total_growth_12m": 3965,
-  "nom_share_of_growth_pct": 90.4,
-  "inflows_12m": 5554,
-  "nom_share_of_inflows_pct": 64.5,
-  "erp_latest": 268899,
-  "annual_growth_pct": 1.5,
+  "quarters_in_series": 181,
+  "natural_increase_12m": 2095,
+  "net_interstate_migration_12m": -1741,
+  "net_overseas_migration_12m": 3826,
+  "total_growth_12m": 4180,
+  "nom_share_of_growth_pct": 91.5,
+  "inflows_12m": 5921,
+  "nom_share_of_inflows_pct": 64.6,
+  "erp_latest": 270184,
+  "annual_growth_pct": 1.57,
   "quarters_nim_positive": 52,
-  "quarters_nim_negative": 128,
-  "quarters_nim_positive_pct": 28.9,
+  "quarters_nim_negative": 129,
+  "quarters_nim_positive_pct": 28.7,
   "nim_last_positive": "September 2021",
-  "nim_consecutive_negative": 18,
+  "nim_consecutive_negative": 19,
   "nim_by_decade": {
     "1980": {
       "quarters": 35,
@@ -38,30 +38,30 @@
       "mean_per_quarter": -483
     },
     "2020": {
-      "quarters": 25,
-      "positive_pct": 16,
-      "mean_per_quarter": -305
+      "quarters": 26,
+      "positive_pct": 15,
+      "mean_per_quarter": -311
     }
   },
   "overseas_dependency": {
-    "1y": 90.4,
-    "5y": 84.5,
-    "10y": 74.4
+    "1y": 91.5,
+    "5y": 85.7,
+    "10y": 74.9
   },
   "volatility": {
     "natural_increase": 0.125,
-    "net_overseas_migration": 0.959,
-    "net_interstate_migration": 1.143
+    "net_overseas_migration": 0.958,
+    "net_interstate_migration": 1.14
   },
   "most_volatile": "net_interstate_migration",
   "robustness_post_2006": {
     "note": "ABS moved net overseas migration to the 12-of-16-months rule from the September quarter of 2006. Levels either side of that date are not comparable.",
-    "quarters": 79,
+    "quarters": 80,
     "window_start": "September 2006",
     "volatility": {
       "natural_increase": 0.148,
-      "net_overseas_migration": 0.773,
-      "net_interstate_migration": 0.942
+      "net_overseas_migration": 0.767,
+      "net_interstate_migration": 0.935
     },
     "ranking_full_series": [
       "net_interstate_migration",
@@ -75,11 +75,11 @@
     ],
     "ranking_unchanged": true,
     "nom_mean_abs_pre": 207.0,
-    "nom_mean_abs_post": 571.4
+    "nom_mean_abs_post": 578.5
   },
   "reconciliation": {
-    "components_sum": 3965,
-    "abs_published_change": 3965,
+    "components_sum": 4180,
+    "abs_published_change": 4180,
     "difference": 0.0,
     "passes": true
   }
